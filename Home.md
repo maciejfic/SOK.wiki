@@ -13,3 +13,5 @@ Polecam dodać plik .gitignore w miejscu w którym będą dokumenty z latexa i z
 `*.out`
 `*.gz`
 `*.toc`
+
+@bedzkowp lubi to.
